@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1043,
+  "structure": "umbrella",
+  "slug": "canberrahomeloanbroker-119",
+  "project": "mortgage-broker-canberra-investment-2f80d0ee9c2f3b3c59a39675479",
+  "parent_t1_ref": "canberrahomeloanbroker-160",
+  "node_role": "feeder",
+  "money_target": "canberrahomeloanbroker.com.au",
+  "primary_kw": "mortgage broker canberra investment",
+  "intended_url": "https://sitesau.github.io/canberrahomeloanbroker-119/",
+  "tier": "T2",
+  "writeback_nonce": "cfa3bd19c1952e97",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/mortgage-broker-canberra-first-home-12305a222670266174d00306c1d/",
+      "anchor": "Mortgage Broker Canberra First Home: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
